@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #ffffff;
+  color: #333333;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+a {
+  color: #4a6cd4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* One column, centered horizontally and vertically */
+.page {
+  max-width: 560px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 60px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Name above the content */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.name {
+  font-size: 22px;
+  font-weight: 500;
+  color: #333333;
+}
+
+.name:hover {
+  text-decoration: none;
+}
+
+/* Menu below the content, side by side */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+nav a {
+  color: #333333;
+}
+
+/* Current page in blue */
+nav a.active {
+  color: #4a6cd4;
+}
+
+/* Content */
+.content img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 75%;
+  display: block;
+}
+
+.content p + p {
+  margin-top: 16px;
+}
+
+/* Justified text block, narrower and centered */
+.text {
+  max-width: 460px;
+  margin: 0 auto;
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* Gear list, same width as the About text */
+.gear-list {
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.group + .group {
+  margin-top: 24px;
+}
+
+.group h2 {
+  font-size: 16px;
+  font-weight: 400;
+  color: #888888;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.row .tag {
+  color: #888888;
+  font-size: 14px;
+}
+
+/* Phones */
+@media (max-width: 600px) {
+  .page {
+    padding: 40px 20px;
+  }
+
+  nav {
+    gap: 14px;
+  }
+}
