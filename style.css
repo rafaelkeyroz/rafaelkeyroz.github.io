@@ -113,6 +113,15 @@ nav a.active {
 .row .tag {
   color: #888888;
   font-size: 14px;
+  text-align: right;
+}
+
+/* Short note under a group title */
+.group .note {
+  color: #888888;
+  font-size: 14px;
+  font-style: italic;
+  margin-bottom: 4px;
 }
 
 /* Phones */
