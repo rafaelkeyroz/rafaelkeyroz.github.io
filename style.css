@@ -35,12 +35,13 @@ a:hover {
 /* Name above the content */
 header {
   text-align: center;
-  margin-bottom: 20px;
+  line-height: 1.1;
+  margin-bottom: 8px;
 }
 
 .name {
   font-family: "Times New Roman", Times, serif;
-  font-size: 30px;
+  font-size: 40px;
   font-weight: 700;
   font-style: italic;
   color: #333333;
