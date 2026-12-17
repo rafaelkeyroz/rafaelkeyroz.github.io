@@ -5,7 +5,7 @@
 }
 
 body {
-  background: #ffffff;
+  background: #FFECD6;
   color: #333333;
   font-family: "Newsreader", Georgia, serif;
   font-size: 16px;
@@ -39,8 +39,10 @@ header {
 }
 
 .name {
-  font-size: 22px;
-  font-weight: 500;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 30px;
+  font-weight: 700;
+  font-style: italic;
   color: #333333;
 }
 
@@ -54,7 +56,7 @@ nav {
   flex-wrap: wrap;
   justify-content: center;
   gap: 8px 24px;
-  margin-top: 24px;
+  margin-top: 12px;
 }
 
 nav a {
@@ -69,23 +71,13 @@ nav a.active {
 /* Content */
 .content img {
   width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  object-position: center 75%;
+  height: auto;
   display: block;
 }
 
 .content p + p {
   margin-top: 16px;
 }
-
-/* One-line intro under the home image */
-.tagline {
-  margin-top: 16px;
-  text-align: center;
-  color: #888888;
-}
-
 
 /* Justified text block, narrower and centered */
 .text {
