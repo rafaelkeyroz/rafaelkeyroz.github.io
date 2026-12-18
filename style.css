@@ -1,143 +1,119 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+/* Quiet page: off-white background, Times New Roman, one text size */
 
 body {
-  background: #FFECD6;
+  margin: 0;
+  background: #fdfaf3;
   color: #333333;
-  font-family: "Newsreader", Georgia, serif;
-  font-size: 16px;
-  line-height: 1.7;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 15px;
+  line-height: 1.4;
 }
 
 a {
-  color: #4a6cd4;
+  color: #333333;
   text-decoration: none;
 }
 
 a:hover {
+  opacity: 0.6;
+}
+
+/* One narrow column, centered on the screen */
+.page {
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 48px 20px 24px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top line: name on the left, contacts on the right.
+   margin-top: auto (here and on the footer) keeps the content in the middle. */
+header {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 8px;
+  border-top: 1px solid #e2ddd2;
+  margin-bottom: 40px;
+}
+
+/* Contacts link: blue and underlined like the other links */
+header a:last-child {
+  color: #0000ff;
   text-decoration: underline;
 }
 
-/* One column, centered horizontally and vertically */
-.page {
-  max-width: 560px;
-  min-height: 100vh;
-  margin: 0 auto;
-  padding: 60px 24px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-/* Name above the content */
-header {
-  text-align: center;
-  line-height: 1.1;
-  margin-bottom: 8px;
-}
-
-.name {
-  font-family: "Times New Roman", Times, serif;
-  font-size: 40px;
-  font-weight: 700;
-  font-style: italic;
-  color: #333333;
-}
-
-.name:hover {
-  text-decoration: none;
-}
-
-/* Menu below the content, side by side */
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px 24px;
-  margin-top: 12px;
-}
-
-nav a {
-  color: #333333;
-}
-
-/* Current page in blue */
-nav a.active {
-  color: #4a6cd4;
-}
-
-/* Content */
-.content img {
+/* Photo */
+img {
+  display: block;
   width: 100%;
   height: auto;
-  display: block;
 }
 
-.content p + p {
-  margin-top: 16px;
-}
-
-/* Justified text block, narrower and centered */
-.text {
-  max-width: 460px;
-  margin: 0 auto;
+/* About text: all lowercase, justified */
+.about {
+  margin: 32px 0 0;
+  text-transform: lowercase;
   text-align: justify;
-  hyphens: auto;
 }
 
-/* Lists, same width as the About text */
-.list {
-  width: 100%;
-  max-width: 460px;
-  margin: 0 auto;
+/* Inner pages: the page title is the only bigger text */
+h1 {
+  margin: 0 0 20px;
+  font-size: 20px;
+  font-weight: normal;
 }
 
-.group + .group {
-  margin-top: 24px;
+h2 {
+  margin: 24px 0 8px;
+  font-size: 15px;
+  font-weight: normal;
+  font-style: italic;
+  color: #999999;
 }
 
-.group h2 {
-  font-size: 16px;
-  font-weight: 400;
-  color: #888888;
+main ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-.row {
+main li {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
   gap: 16px;
+  padding: 4px 0;
 }
 
-.row .tag {
-  color: #888888;
-  font-size: 14px;
+main li span:last-child {
+  color: #999999;
   text-align: right;
 }
 
-/* Short note under a group title */
-.group .note {
-  color: #888888;
-  font-size: 14px;
-  font-style: italic;
-  margin-bottom: 4px;
+/* Home, skills, projects and github: classic blue underlined links */
+.links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
 }
 
-/* Phones */
-@media (max-width: 600px) {
-  .page {
-    padding: 40px 20px;
-  }
+.links a {
+  color: #0000ff;
+  text-decoration: underline;
+}
 
-  nav {
-    gap: 8px 14px;
-  }
+.place {
+  margin: 28px 0 0;
+  color: #666666;
+}
 
-  /* Justified text opens wide gaps on narrow screens */
-  .text {
-    text-align: left;
-  }
+/* Small copyright at the very bottom */
+footer {
+  margin-top: auto;
+  padding-top: 64px;
+  color: #999999;
 }
