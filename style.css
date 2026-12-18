@@ -1,16 +1,35 @@
 /* Quiet page: off-white background, Times New Roman, one text size */
 
+/* Colors for each mode */
+:root {
+  --bg: #fdfaf3;
+  --text: #333333;
+  --soft: #666666;
+  --muted: #999999;
+  --line: #e2ddd2;
+  --link: #0000ff;
+}
+
+:root[data-theme="dark"] {
+  --bg: #000000;
+  --text: #e6e6e6;
+  --soft: #aaaaaa;
+  --muted: #808080;
+  --line: #2a2a2a;
+  --link: #8ab4ff;
+}
+
 body {
   margin: 0;
-  background: #fdfaf3;
-  color: #333333;
+  background: var(--bg);
+  color: var(--text);
   font-family: "Times New Roman", Times, serif;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.4;
 }
 
 a {
-  color: #333333;
+  color: var(--text);
   text-decoration: none;
 }
 
@@ -20,7 +39,7 @@ a:hover {
 
 /* One narrow column, centered on the screen */
 .page {
-  max-width: 440px;
+  max-width: 540px;
   margin: 0 auto;
   padding: 48px 20px 24px;
   min-height: 100vh;
@@ -37,13 +56,13 @@ header {
   justify-content: space-between;
   align-items: flex-start;
   padding-top: 8px;
-  border-top: 1px solid #e2ddd2;
+  border-top: 1px solid var(--line);
   margin-bottom: 40px;
 }
 
 /* Contacts link: blue and underlined like the other links */
 header a:last-child {
-  color: #0000ff;
+  color: var(--link);
   text-decoration: underline;
 }
 
@@ -64,16 +83,16 @@ img {
 /* Inner pages: the page title is the only bigger text */
 h1 {
   margin: 0 0 20px;
-  font-size: 20px;
+  font-size: 22px;
   font-weight: normal;
 }
 
 h2 {
   margin: 24px 0 8px;
-  font-size: 15px;
+  font-size: 16px;
   font-weight: normal;
   font-style: italic;
-  color: #999999;
+  color: var(--muted);
 }
 
 main ul {
@@ -90,7 +109,7 @@ main li {
 }
 
 main li span:last-child {
-  color: #999999;
+  color: var(--muted);
   text-align: right;
 }
 
@@ -102,18 +121,32 @@ main li span:last-child {
 }
 
 .links a {
-  color: #0000ff;
+  color: var(--link);
   text-decoration: underline;
 }
 
 .place {
   margin: 28px 0 0;
-  color: #666666;
+  color: var(--soft);
 }
 
 /* Small copyright at the very bottom */
 footer {
   margin-top: auto;
   padding-top: 64px;
-  color: #999999;
+  color: var(--muted);
+}
+
+/* Light / dark button in the top right corner */
+.theme-toggle {
+  position: fixed;
+  top: 16px;
+  right: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--link);
+  text-decoration: underline;
+  cursor: pointer;
 }
